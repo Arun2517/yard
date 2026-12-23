@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace the reserved placeholder with the final HTTPS domain before publishing.
+Sitemap: https://your-final-domain.example/sitemap.xml
